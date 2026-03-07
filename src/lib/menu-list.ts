@@ -52,8 +52,8 @@ export function getMenuList(pathname: string): Group[] {
           submenus: [],
         },
         {
-          href: "/CoDefinition",
-          label: "Co-définition",
+          href: "/ideation",
+          label: "Ideation collaboratif",
           active: pathname.includes("/CoDefinition"),
           icon: Clipboard,
           submenus: [],
