@@ -54,17 +54,11 @@ export function getMenuList(pathname: string): Group[] {
         {
           href: "/ideation",
           label: "Ideation collaboratif",
-          active: pathname.includes("/CoDefinition"),
+          active: pathname.includes("/ideation"),
           icon: Clipboard,
           submenus: [],
         },
-        {
-          href: "/brainstorming",
-          label: "Idéation",
-          active: pathname.includes("/brainstorming"),
-          icon: Users,
-          submenus: [],
-        },
+        
         {
           href: "/co-conception",
           label: "Co-conception",
